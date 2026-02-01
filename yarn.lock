@@ -1760,7 +1760,7 @@ __metadata:
     rollup-plugin-visualizer: "npm:^6.0.3"
     semver: "npm:^7.7.2"
     switch-ts: "npm:^1.1.1"
-    systeminformation: "npm:^5.27.10"
+    systeminformation: "npm:^5.27.14"
     tsup: "npm:^8.5.0"
     typescript: "npm:~5.9.2"
     url: "npm:^0.11.4"
@@ -28307,12 +28307,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"systeminformation@npm:^5.27.10":
-  version: 5.27.10
-  resolution: "systeminformation@npm:5.27.10"
+"systeminformation@npm:^5.27.14":
+  version: 5.30.7
+  resolution: "systeminformation@npm:5.30.7"
   bin:
     systeminformation: lib/cli.js
-  checksum: 10/0f4b9cf59737dbc2759981f29ca270d7ea51f9d166c5c31e67c5eb6afc13b768b676e0270fd31228093d3f7303fa777742f97a0b82aa2c72e63e5eceb171be70
+  checksum: 10/d15af2f5593b0daf1b40d0f7908fa3b07f39fa46ff74c263828859c38979a51952ea608f6438cb787b6fc4489efcccc41abf65cc24a44f8c9c9fa1d76a9ae79c
   conditions: (os=darwin | os=linux | os=win32 | os=freebsd | os=openbsd | os=netbsd | os=sunos | os=android)
   languageName: node
   linkType: hard
